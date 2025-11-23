@@ -1,2 +1,3 @@
-# Learning-
-i am a beginner, will accept any help!
+#Learning
+This is my first Git Repository
+Name- Soumyadeep Nag
